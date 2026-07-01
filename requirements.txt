@@ -1,0 +1,7 @@
+# Python-зависимости конвейера (torch/CUDA уже в образе runpod/pytorch).
+# Ставятся через setup_runpod.sh (pip install ...). Версии не пиним — берём под CUDA образа.
+faster-whisper
+whisperx
+torchaudio
+nltk
+soundfile
